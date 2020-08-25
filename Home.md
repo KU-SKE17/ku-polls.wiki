@@ -1,1 +1,9 @@
-# Home
+Welcome to Ku-polls - the open-source, Web application platform to creating a poll for Kasetsart students.
+
+This wiki is the main source of documentation for developers working with (or contributing to) this Ku-polls project. If right now you couldn't imagine what this web site going to look like, I would say it will analogous to [SurveyMonkey](https://www.surveymonkey.com/), [JotForm](https://www.jotform.com/), or [Google Form](https://www.google.com/forms/about/).
+
+## Quick navigation
+
+[[Vision Statement]]
+
+[[Requirements]]
